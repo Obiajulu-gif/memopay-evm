@@ -1,0 +1,23 @@
+{
+  "name": "memopay-evm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run && cd contracts && npx hardhat test solidity",
+    "check-tokens": "tsx scripts/check-tokens.ts",
+    "deploy": "tsx scripts/deploy.ts",
+    "demo:invoice": "tsx scripts/demo-invoice.ts",
+    "demo:agent": "tsx scripts/demo-agent.ts",
+    "wallets": "tsx scripts/wallets.ts",
+    "register-agent": "tsx scripts/register-agent.ts",
+    "e2e": "tsx scripts/e2e-local.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "viem": "^2.58.8",
+    "vitest": "^5.1.2"
+  }
+}
