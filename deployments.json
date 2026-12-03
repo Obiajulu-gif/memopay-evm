@@ -2,6 +2,8 @@
   "celo": {
     "settlement": "0xdd044da37f0cf64b3c105fa279c02440badd06e3",
     "tx": "0x30afabe7150e463df3603e17f13d7d331cd9bd60521858bdb30c50cd80ea6069",
-    "deployedAt": "2026-12-03T11:24:52.093Z"
+    "deployedAt": "2026-12-03T11:24:52.093Z",
+    "agentId": "10227",
+    "agentTx": "0x6ecb0b504353bf0c90e8fc9caaf0f03888a6ec4ca868b8b986d7cdb6e79fa053"
   }
 }
