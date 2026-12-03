@@ -1,5 +1,5 @@
 // Deploys MemoPayInvoices to a TESTNET:  npx tsx scripts/deploy.ts baseSepolia
-// Mainnet deployment is intentionally refused here; do it from your own wallet.
+// Mainnets need an explicit --mainnet flag.
 import { createPublicClient, createWalletClient, http, zeroAddress, type Abi, type Hex } from 'viem';
 import { privateKeyToAccount } from 'viem/accounts';
 import artifact from '../src/artifact.json' with { type: 'json' };
@@ -8,7 +8,7 @@ import { saveDeployment } from '../src/deployments.js';
 import { key } from '../src/env.js';
 
 const net = network(process.argv[2] ?? '');
-if (!net.testnet) throw new Error(`${net.key} is a mainnet; this script only deploys to testnets.`);
+if (!net.testnet && !process.argv.includes('--mainnet')) throw new Error(`${net.key} is a mainnet: pass --mainnet to confirm.`);
 
 const account = privateKeyToAccount(key('DEPLOYER_KEY'));
 const publicClient = createPublicClient({ chain: net.chain, transport: http() });

@@ -1,1 +1,7 @@
-{}
+{
+  "celo": {
+    "settlement": "0xdd044da37f0cf64b3c105fa279c02440badd06e3",
+    "tx": "0x30afabe7150e463df3603e17f13d7d331cd9bd60521858bdb30c50cd80ea6069",
+    "deployedAt": "2026-12-03T11:24:52.093Z"
+  }
+}

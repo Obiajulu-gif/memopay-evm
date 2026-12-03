@@ -17,7 +17,7 @@ const abi = parseAbi([
 ]);
 
 const net = network(process.argv[2] ?? 'celoSepolia');
-if (!net.testnet) throw new Error('Testnet only from this script; register on mainnet from your own wallet.');
+if (!net.testnet && !process.argv.includes('--mainnet')) throw new Error(`${net.key} is a mainnet: pass --mainnet to confirm.`);
 const registry = REGISTRY[net.key];
 if (!registry) throw new Error(`No ERC-8004 registry configured for ${net.key}`);
 

@@ -4,10 +4,23 @@
   "description": "Pay-per-call settlement for AI agents. A service answers HTTP 402 with a merchant-signed MemoPay invoice; the agent pays the exact amount in Circle USDC with one EIP-3009 authorization through the MemoPayInvoices contract, and the service verifies the InvoicePaid event before serving the call. No allowances, no custody, one payment buys one call.",
   "image": "https://memopay.vercel.app/icon.png",
   "services": [
-    { "name": "web", "endpoint": "https://github.com/Obiajulu-gif/memopay-evm" },
-    { "name": "x-memopay-402", "endpoint": "https://github.com/Obiajulu-gif/memopay-evm#agent-pay-per-call", "version": "1" }
+    {
+      "name": "web",
+      "endpoint": "https://github.com/Obiajulu-gif/memopay-evm"
+    },
+    {
+      "name": "x-memopay-402",
+      "endpoint": "https://github.com/Obiajulu-gif/memopay-evm#agent-pay-per-call",
+      "version": "1"
+    },
+    {
+      "name": "celo-settlement-contract",
+      "endpoint": "eip155:42220:0xdd044da37f0cf64b3c105fa279c02440badd06e3"
+    }
   ],
   "x402Support": false,
   "active": true,
-  "supportedTrust": ["reputation"]
+  "supportedTrust": [
+    "reputation"
+  ]
 }
